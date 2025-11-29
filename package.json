@@ -1,6 +1,6 @@
 {
   "name": "cantena-mcp",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "MCP server for Cantena code intelligence",
   "main": "./build/index.js",
   "bin": {
